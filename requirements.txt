@@ -1,0 +1,9 @@
+# Core CPU dependencies (V4 solver + Wake-T quasistatic 2D)
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+wake-t>=0.7.0
+
+# Optional GPU dependency for Tier 3 FBPIC (Nm=2) verification:
+# pip install fbpic
+# (Use the matching CuPy package pre-installed in your CUDA environment)
