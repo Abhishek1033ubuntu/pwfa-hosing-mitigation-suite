@@ -138,7 +138,26 @@ python src/03_fbpic_m1_hosing_gpu.py
 
 ---
 
-## 7. Author Credentials & Collaboration
+## 7. Related Case Studies & International References
+
+### Related In-Silico Engineering & Instability Mitigation Repositories
+* **[`aeroelastic-flutter-lco-mitigation`](https://github.com/Abhishek1033ubuntu/aeroelastic-flutter-lco-mitigation)** — Aeroelastic flutter and limit-cycle oscillation (LCO) mitigation for high-aspect-ratio structures using passive composite tailoring and bounded non-uniform rib sizing across dynamic-pressure and atmospheric stress sweeps.
+* **[`two-phase-flow-mitigation`](https://github.com/Abhishek1033ubuntu/two-phase-flow-mitigation)** — Control of two-phase flow maldistribution, dry-out, and Ledinegg surge instability in parallel thermal loops via pressure-balanced spool regulation and anti-fouling coatings under +40% heat-surge testing.
+* **[`pulsed-high-b-magnetic-nozzle-poc`](https://github.com/Abhishek1033ubuntu/pulsed-high-b-magnetic-nozzle-poc)** — Pulsed high-B magnetic nozzle plasma detachment and Xenon 2D PIC plume collimation modeling for advanced propulsion interfaces.
+* **[`project-nest`](https://github.com/Abhishek1033ubuntu/project-nest)** — Causal fault diagnosis and edge telemetry platform (`NORMAL_RUN`, `DEGRADED_WARN`, `CONTROLLED_DECEL`) for industrial and precision-stage stability monitoring.
+
+### International PWFA Facilities & Open-Source Reference Platforms
+* **SLAC FACET-II (USA):** [https://facet.slac.stanford.edu/](https://facet.slac.stanford.edu/) — Facility for Advanced Accelerator Experimental Tests II, the benchmark `10 GeV` beam-driven PWFA experimental regime referenced in this study (`n0 ≈ 2.0e16 cm^-3`).
+* **DESY FLASHForward (Germany):** [https://flashforward.desy.de/](https://flashforward.desy.de/) — International beam-driven plasma wakefield acceleration facility investigating high-repetition-rate stability, emittance preservation, and active plasma diagnostics.
+* **CERN AWAKE (Switzerland):** [https://awake.web.cern.ch/](https://awake.web.cern.ch/) — Advanced Proton Driven Plasma Wakefield Acceleration Experiment addressing long-stage plasma density modulation and transverse stability.
+* **EuPRAXIA (European Consortium):** [https://www.eupraxia-project.eu/](https://www.eupraxia-project.eu/) — European Plasma Research Accelerator with Excellence in Applications, establishing collider- and FEL-grade energy-spread and beam-quality requirements.
+* **Wake-T (Fast 2D Quasistatic Wakefield Tracker):** [https://github.com/AngelFP/Wake-T](https://github.com/AngelFP/Wake-T) — Open-source quasistatic 2D tracking code used for Tier 2 verification (`0.85 m` real-field acceleration and density tapering).
+* **FBPIC (Fourier-Bessel Particle-In-Cell):** [https://github.com/fbpic/fbpic](https://github.com/fbpic/fbpic) — Quasi-3D spectral PIC code (`Nm = 2` azimuthal mode decomposition) used for Tier 3 GPU verification of the self-consistent `m = 1` dipole hosing mode.
+* **HiPACE++ (3D Quasistatic PIC):** [https://github.com/HiPACE/hipace](https://github.com/HiPACE/hipace) — AMReX-based 3D quasistatic PIC reference standard for future multi-GPU HPC production runs.
+
+---
+
+## 8. Author Credentials & Collaboration
 
 * **Lead Author / Principal Investigator / Sole Inventor:** Abhishek Singh
 * **Location:** Madhya Pradesh, India
