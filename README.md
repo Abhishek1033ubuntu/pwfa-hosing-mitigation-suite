@@ -6,7 +6,8 @@
 [![Wake-T](https://img.shields.io/badge/Cross--Check-Wake--T%20(2D)-orange)](https://github.com/AngelFP/Wake-T)
 [![FBPIC](https://img.shields.io/badge/Cross--Check-FBPIC%20(Nm%3D2%20GPU)-purple)](https://github.com/fbpic/fbpic)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
-[![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)  
+[![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abhishek1033ubuntu/pwfa-hosing-mitigation-suite/blob/main/notebooks/pwfa_hosing_validation.ipynb)  
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25712431-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25712431)  
 
 **Active Beam-Breakup (Hosing) Instability Mitigation for a 0.85 m Relativistic Plasma Wakefield Accelerator (PWFA)**
@@ -125,6 +126,11 @@ python src/02_wake_t_quasistatic_2d.py
 # Run FBPIC quasi-3D PIC (Nm=2) verification (requires CUDA GPU + fbpic)
 pip install fbpic
 python src/03_fbpic_m1_hosing_gpu.py
+
+### Run Directly in Google Colab
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abhishek1033ubuntu/pwfa-hosing-mitigation-suite/blob/main/notebooks/pwfa_hosing_validation.ipynb)
+
+> Run **Cells 1–2** (`V4` + `Wake-T`) on a **Standard CPU** runtime. Switch to a **T4 GPU** runtime only for **Cell 3** (`FBPIC`, `Nm = 2`).
 
 ```
 
