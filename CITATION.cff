@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or technical case study in your research, please cite it using the metadata below."
+title: "pwfa-hosing-mitigation-suite: Active Beam-Breakup (Hosing) Instability Mitigation for a 0.85 m Relativistic PWFA"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: "Apache-2.0"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+repository-code: "https://github.com/Abhishek1033ubuntu/pwfa-hosing-mitigation-suite"
+url: "https://github.com/Abhishek1033ubuntu/pwfa-hosing-mitigation-suite"
+abstract: >-
+  In-silico proof-of-concept and multi-tier physics validation of an active
+  hybrid mitigation architecture (1.27 THz pilot pulse train, reinforced
+  6-coil active MHz lattice, +22% longitudinal density taper, and 4-8% BNS
+  energy chirp) to suppress m=1 dipole beam-breakup (hosing) instability in a
+  0.85 m relativistic Plasma Wakefield Accelerator (n0 = 2.0e16 cm^-3, 10 GeV
+  witness beam). Achieves 100.0% survival across 100 stressed shots and is
+  cross-checked using Wake-T (quasistatic 2D) and FBPIC (quasi-3D PIC, Nm=2).
+keywords:
+  - pwfa
+  - plasma-wakefield-accelerator
+  - hosing-instability
+  - beam-breakup
+  - bns-damping
+  - wake-t
+  - fbpic
+  - particle-in-cell
+  - multiphysics-simulation
+  - in-silico-poc
